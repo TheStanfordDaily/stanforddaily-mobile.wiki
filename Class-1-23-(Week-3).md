@@ -1,6 +1,6 @@
 It's been one week of Sprint 1.
 
-**Alex**:
+**Alex**: (todo get screenshots)
 - Center on Stanford campus
 - On the emulator, geolocation does not work.
 - Added the search bar on the top
@@ -13,6 +13,15 @@ It's been one week of Sprint 1.
 - Centered at Stanford
 - Added a marker at the Stanford Daily building, with title and description
 - Can use multiple markers from Stanford Daily API
+- Next steps:
+  - Each marker represents a location, and it shows a list of multiple articles which should be linked.
+  - Maybe use `showsPointsOfInterest` to de-clutter the map.
 
-**Yifei**:
-- test
+**Yifei**: (todo get doc)
+- List of notable places
+- People often used different tags for the same thing.
+- Set up the REST API endpoints: with name, description, coordinates, article count
+  - one endpoint for location list, one endpoint location detail: with articles for detail.
+- Some places have a lot of articles, some have less
+- Full text search?
+- Todo: Add more places, locations, code into JSON
