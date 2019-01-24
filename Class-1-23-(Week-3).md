@@ -25,3 +25,6 @@ It's been one week of Sprint 1.
 - Some places have a lot of articles, some have less
 - Full text search?
 - Todo: Add more places, locations, code into JSON
+
+# Sprint planning
+Sprint 1 will last 3 weeks, instead of 2 weeks. This way, we'll have an extra week to implement the "nearest to me" and "search" features.
