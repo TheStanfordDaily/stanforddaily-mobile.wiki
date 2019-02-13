@@ -3,7 +3,7 @@ Alex https://docs.google.com/presentation/d/1r4b2kctnJJ951tnuz2iJ-2lnd5hL_m_v9nJ
 
 Shana https://docs.google.com/presentation/d/1_bln_Hi_w3ws5YNhpxWeuKkiyv2i0I_Ny8YK9VRNfpA/edit#slide=id.g4f64950486_0_0
 - search results, zoom to results
-- # of articles?
+- number of articles?
 - mockups of "follow" button
 
 Yifei
