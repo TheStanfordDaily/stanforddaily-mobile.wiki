@@ -26,8 +26,19 @@ Advertising: memes, scavenger hunt, flyering, -- something in the first week.
 - Admit Weekend: admit weekend map and guide.
 
 Events, Jobs
+
 Comments
+
 Interactively use the app -- tip functionality (take a picture, type something up)
+
 Magazine
+
 Podcasts
+
 Ads
+
+Next week:
+
+- Plan for the launch
+- Put everything together.
+- Finals week: reflection paper
