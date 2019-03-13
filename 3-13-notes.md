@@ -13,3 +13,10 @@ Shana
 Yifei
 - push notification plugin
 - todo: cap the word count, documentation
+
+Timeline:
+- March 17 - finish up bug fixes / things left from this week
+- Mon March 25 - start testing with group of testers
+- Wed March 27 - finish up the remaining features left
+- Mon April 1 - soft launch
+- April 25 - Admit Weekend
