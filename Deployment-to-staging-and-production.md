@@ -1,8 +1,5 @@
-1. Create an ssh key using `ssh-keygen` if you don't already have one; send the public key to Ashwin and he will add you to the wpengine list of allowed ssh keys.
-2. Just do a git push.
+Apps:
 
-# Staging
-git@git.wpengine.com:staging/stanforddaily2.git
+Go to https://appstoreconnect.apple.com. Select user, check "Access to Certificates, Identifiers & Profiles."
 
-# Production
-git@git.wpengine.com:production/stanforddaily2.git
+![image](https://user-images.githubusercontent.com/1689183/55100547-7e8e0b00-5098-11e9-87ac-edd5a5937df3.png)
